@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project filever="1.0" ProjectVer="1.0">
+	<DataGrpSet>
+		<Group ID="1" Vession="1" Timer="15" FastSample="0" FastTimmer="0" GroupNames="GroupName0Record0Record0Record0Record0Record0Record0Record0" MaxSize="13.00" MaxRecord="209715" Trigger="0" TriggAddr="" ChannelCount="2" UseTimerAddr="0" TimerAddr="" UseSampleValue="0" SampleValue="0" Cloud="0" Start="1" End="1" FileName="GroupName0">
+			<Data ID="1" Name="Channel1Channel1Channel1Channel1Channel1Channel1Channel1Channel1" WordAddr="0#HDW3000" DataFormat="104" IsBitCollect="0" ByteLen="1" DigitCount="4.0" Use="0" />
+			<Data ID="2" Name="Channel2Channel2Channel2Channel2Channel2Channel2Channel2Channel2" WordAddr="0#HDW3001" DataFormat="104" IsBitCollect="0" ByteLen="1" DigitCount="4.0" Use="0" />
+		</Group>
+	</DataGrpSet>
+</project>

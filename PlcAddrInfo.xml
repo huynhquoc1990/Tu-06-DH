@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project filever="1.0">
+	<AddrInfo ScrnNo="11" HasNoPlcAddr="1">
+		<HMIAddr />
+		<WordAddr>
+			<Add Addr="HDW_W_0000008" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000010" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000012" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000020" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000018" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000016" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000014" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000022" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000006" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000004" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000002" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000000" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000070" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000024" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000026" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000028" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000030" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000038" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000036" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000034" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000032" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000046" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000044" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000042" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000040" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000054" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000052" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000050" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000048" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000056" Len="2" Fast="0" />
+			<Add Addr="HDW_W_0000300" Len="1" Fast="0" />
+			<Add Addr="HDW_W_0000002" Len="1" Fast="0" />
+		</WordAddr>
+	</AddrInfo>
+</project>
+<PLCAddr>
+	<WordAddr>
+		<Add Addr="HDW_W_0001000" Len="1" Fast="0" />
+	</WordAddr>
+</PLCAddr>
+<PLCAddr>
+	<WordAddr>
+		<Add Addr="HDW_W_0001000" Len="1" Fast="0" />
+	</WordAddr>
+</PLCAddr>
+<PLCAddr>
+	<WordAddr>
+		<Add Addr="HDW_W_0000000" Len="1" Fast="0" />
+	</WordAddr>
+</PLCAddr>

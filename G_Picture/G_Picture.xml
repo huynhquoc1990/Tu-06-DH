@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<G_Picture G_PictureVer="2.0">
+	<G_bmplib FileType="1" CurBmpTotal="37" AllBmpTotal="127">
+		<G_bmp Default="1" szFilename="Bmp1" nId="1" nTotalStatus="2" nNewTotalStatus="0">
+			<MulStatus szFilename="Bmp1_0.dat" dwMID="0" />
+			<MulStatus szFilename="Bmp1_1.dat" dwMID="1" />
+		</G_bmp>
+		<G_bmp Default="1" szFilename="Bmp2_0.dat" nId="2" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp3_0.dat" nId="3" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp4_0.dat" nId="4" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp5_0.dat" nId="5" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp6_0.dat" nId="6" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp7_0.dat" nId="7" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp8_0.dat" nId="8" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp9_0.dat" nId="9" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp10_0.dat" nId="10" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp11_0.dat" nId="11" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp12_0.dat" nId="12" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp13_0.dat" nId="13" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp Default="1" szFilename="Bmp14" nId="14" nTotalStatus="2" nNewTotalStatus="0">
+			<MulStatus szFilename="Bmp14_0.dat" dwMID="0" />
+			<MulStatus szFilename="Bmp14_1.dat" dwMID="1" />
+		</G_bmp>
+		<G_bmp szFilename="Bmp102_0.dat" nId="102" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Lamp" szFilename="Lamp0021.svg" nId="103" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp104_0.dat" nId="104" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp105_0.dat" nId="105" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp108_0.dat" nId="108" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Icon" szFilename="Icon0022.svg" nId="109" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp111_0.dat" nId="111" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp112_0.dat" nId="112" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Icon" szFilename="Icon0001.svg" nId="113" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Icon" szFilename="Icon0002.svg" nId="114" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Button" szFilename="Button0018.svg" nId="115" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Rectangle" szFilename="Rectangle0303.svg" nId="116" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp117_0.dat" nId="117" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp118_0.dat" nId="118" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp119_0.dat" nId="119" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Button" szFilename="Button0106.svg" nId="120" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp szFilename="Bmp121_0.dat" nId="121" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Icon" szFilename="Icon0005.svg" nId="122" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp IsVector="1" szPath="Icon" szFilename="Icon0005.svg" nId="123" nTotalStatus="1" nNewTotalStatus="0" />
+		<G_bmp nId="124" szFilename="Bmp124" nTotalStatus="2" nNewTotalStatus="0">
+			<MulStatus dwMID="0" IsVector="1" szPath="Icon" szFilename="Icon0005.svg" bSavePng="0" bTransparent="0" cTransColor="0" />
+			<MulStatus dwMID="1" IsVector="1" szPath="Icon" szFilename="Icon0005.svg" bSavePng="0" bTransparent="0" cTransColor="0" />
+		</G_bmp>
+		<G_bmp nId="125" nTotalStatus="2" nNewTotalStatus="0">
+			<MulStatus dwMID="0" IsVector="1" szPath="Switch" szFilename="Switch0004.svg" />
+			<MulStatus dwMID="1" IsVector="1" szPath="Switch" szFilename="Switch0003.svg" />
+		</G_bmp>
+		<G_bmp szFilename="Bmp126" nId="126" nTotalStatus="2" nNewTotalStatus="0">
+			<MulStatus szFilename="Bmp126_0.dat" dwMID="0" />
+			<MulStatus szFilename="Bmp126_1.dat" dwMID="1" />
+		</G_bmp>
+		<G_bmp szFilename="Bmp127_0.dat" nId="127" nTotalStatus="1" nNewTotalStatus="0" />
+	</G_bmplib>
+</G_Picture>

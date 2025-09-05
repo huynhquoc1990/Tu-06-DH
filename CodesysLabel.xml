@@ -1,0 +1,44 @@
+<ProjectInfo>
+	<Symbols LinkID="2" UserName="" UserPwd="">
+		<Symbol>
+			<Name>Application.PLC_PRG.X0</Name>
+			<RegId>13</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+		<Symbol>
+			<Name>Application.PLC_PRG.X1</Name>
+			<RegId>14</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+		<Symbol>
+			<Name>Application.PLC_PRG.X2</Name>
+			<RegId>15</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+		<Symbol>
+			<Name>Application.PLC_PRG.X3</Name>
+			<RegId>16</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+		<Symbol>
+			<Name>Application.PLC_PRG.Y0</Name>
+			<RegId>21</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+		<Symbol>
+			<Name>Application.PLC_PRG.Y1</Name>
+			<RegId>22</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+		<Symbol>
+			<Name>Application.PLC_PRG.Y2</Name>
+			<RegId>23</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+		<Symbol>
+			<Name>Application.PLC_PRG.Y3</Name>
+			<RegId>24</RegId>
+			<DataType>BOOL</DataType>
+		</Symbol>
+	</Symbols>
+</ProjectInfo>

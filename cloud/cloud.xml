@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project filever="1.0">
+	<BaseSet URL="" RemotePswd="888888" UploadTo="1" UpdateTime="2" ServerType="1" DataSaving="1" Use="0" PrivateDeploy="" />
+	<MqttSet URL="" PORT="0" ClientID="" ConnTimeout="10" KeepAlive="60" Cleansession="0" Username="" Password="" Qos="1" Retained="0" LastWill="" Testament="" IsCrt="0" CrtName="" />
+	<DataGrpSet Cloud="1" CustomName="">
+		<CloudMerchant ID="1" GroupName="Record1" Trigger="0" ChannelCount="10" Timer="1" DataFormat="105" Cond="0" TriggerValue="0" TriggAddr="">
+			<Data ID="1" WordAddr="0#HDW0" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel1" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="2" WordAddr="0#HDW2" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel2" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="3" WordAddr="0#HDW4" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel3" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="4" WordAddr="0#HDW6" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel4" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="5" WordAddr="0#HDW8" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel5" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="6" WordAddr="0#HDW10" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel6" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="7" WordAddr="0#HDW12" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel7" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="8" WordAddr="0#HDW14" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel8" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="9" WordAddr="0#HDW16" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel9" IsBitCollect="0" RW="0" CustomValue="" />
+			<Data ID="10" WordAddr="0#HDW18" DataFormat="206" DataLimit="-9999,9999" ByteLen="2" DigitCount="4.0" Name="Channel10" IsBitCollect="0" RW="0" CustomValue="" />
+		</CloudMerchant>
+	</DataGrpSet>
+	<PlcSet>
+		<Connection ID="1" Type="ModBus RTU Slave(All Fuction)" Port="COM1" />
+	</PlcSet>
+</project>
